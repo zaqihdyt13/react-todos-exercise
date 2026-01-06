@@ -3,7 +3,7 @@ export default function Home() {
     <div className="p-5 mb-4 bg-light rounded-3">
       <div className="container-fluid py-5">
         <h1 className="display-5 fw-bold">REACT (VITE) + jsonplaceholder</h1>
-        <p className="col-md-8 fs-4">Belajar TODOS</p>
+        <p className="col-md-8 fs-4">Belajar TODOS Aja</p>
       </div>
     </div>
   );
